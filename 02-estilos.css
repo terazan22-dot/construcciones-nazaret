@@ -1,0 +1,154 @@
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin:0;
+    color:#222;
+    background-color: #c9c9c9;
+}
+
+.barra-superior{
+    background: #1f2933;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* ENCABEZADO */
+header{
+    background:#111;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+    font-size:38px;
+    letter-spacing:1px;
+}
+
+header p{
+    margin-top:8px;
+    color:#c9c9c9;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+/* SECCIONES */
+section{
+    background: rgb(255, 255, 255); /* menos blanco */
+    backdrop-filter: blur(4px); /* menos neblina */
+    -webkit-backdrop-filter: blur(4px);
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 20px;
+    color: #111;
+    border: 1px solid rgb(255, 255, 255); /* borde fino elegante */
+}
+
+/* TITULOS */
+h2{
+    color:#111;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+h3{
+    color:#111;
+    font-size:25px;
+    margin-bottom:10px;
+    font-weight: bold;
+}
+
+p{
+    font-size: 20px; /* tamaño más grande */
+    color: #111; /* negro elegante */
+    font-weight: 500; /* un poco más fuerte */
+}
+
+/* LISTA SERVICIOS */
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    padding:10px 0;
+    border-bottom:1px solid #eee;
+    font-size:22px;
+}
+
+/* BOTON WHATSAPP */
+
+.boton{
+    background:#111;
+    color:white;
+    border:none;
+    padding:16px 28px;
+    font-size:20px;
+    border-radius:10px;
+    cursor:pointer;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.boton:hover{
+    background:#c59d2f; /* dorado elegante */
+    color:#111;
+}
+
+
+/* ====== TRABAJOS REALIZADOS ====== */
+
+.contenedor-imagenes img{
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contenedor-imagenes img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.boton {
+    background-color: #25D366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.estrellas{
+  color: gold;
+  font-size: 20px;
+}
+
+.opinion{
+  margin-bottom: 20px;
+}
+
+.cliente{
+  font-weight: bold;
+}
+
+footer {
+  padding-left: 20px; /* Espacio desde el borde izquierdo */
+  padding-right: 20px; /* Opcional: espacio desde el borde derecho */
+  padding-top: 15px; /* Espacio arriba */
+  padding-bottom: 15px; /* Espacio abajo */
+  background-color: #f1f1f1; /* Por ejemplo, fondo gris */
+}
